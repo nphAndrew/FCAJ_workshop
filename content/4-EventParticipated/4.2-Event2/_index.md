@@ -7,7 +7,6 @@ pre: " <b> 4.2. </b> "
 ---
 
 
-# Event 2
 Event report: “AWS Cloud and AI Day Hanoi 2026 (HCMC Watch Party)”
 
 | Item | Details |

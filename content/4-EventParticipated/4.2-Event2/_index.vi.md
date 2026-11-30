@@ -7,7 +7,6 @@ pre: " <b> 4.2. </b> "
 ---
 
 
-# Event 2
 Bài thu hoạch “AWS Cloud and AI Day Hanoi 2026 (Watch Party tại TP.HCM)”
 
 | Mục | Thông tin |

@@ -7,7 +7,6 @@ pre: " <b> 4.3. </b> "
 ---
 
 
-# Event 3
 Event report: “FCAJ x FPTU: Cloud Mastery 1”
 
 | Item | Details |

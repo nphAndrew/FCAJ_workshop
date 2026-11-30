@@ -7,7 +7,6 @@ pre: " <b> 4.1. </b> "
 ---
 
 
-# Event 1
 Bài thu hoạch “Buildrathon Kickoff: Code the Future with CMC Global”
 
 | Mục | Thông tin |
