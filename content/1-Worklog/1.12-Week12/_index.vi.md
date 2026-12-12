@@ -13,8 +13,10 @@ pre: " <b> 1.12. </b> "
 
 ### Mục tiêu tuần 12
 
-* Tổng kết kiến thức và kinh nghiệm thu được trong kỳ thực tập.
-* Hoàn tất các yêu cầu còn lại của chương trình FCAJ.
+* Hệ thống hóa những kiến thức chuyên môn và kỹ năng thực hành đã tích lũy trong suốt kỳ thực tập, đồng thời nhìn lại cách vận dụng các nội dung đã học vào những nhiệm vụ thực tế của dự án.
+* Hoàn thiện các hoạt động học tập, tài liệu và yêu cầu còn lại theo lộ trình của chương trình FCAJ, đảm bảo các mục tiêu đào tạo và nội dung thực tập được thực hiện đầy đủ.
+* Tự đánh giá quá trình tiến bộ của bản thân, xác định những kỹ năng còn hạn chế và xây dựng định hướng học tập tiếp theo, tập trung vào điện toán đám mây, phát triển AI và triển khai ứng dụng trên AWS.
+* Đúc kết kinh nghiệm làm việc trong môi trường phát triển dự án theo nhóm, đặc biệt là khả năng tự nghiên cứu, phối hợp với đồng đội, trao đổi kỹ thuật và chủ động giải quyết vấn đề trong quá trình xây dựng sản phẩm thực tế.
 
 ### Kế hoạch hoàn tất chương trình
 

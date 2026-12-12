@@ -13,8 +13,10 @@ pre: " <b> 1.12. </b> "
 
 ### Week 12 Objectives
 
-* Review knowledge and experience gained during the internship.
-* Complete any remaining FCAJ program requirements.
+* Consolidated the technical knowledge and practical skills acquired throughout the internship, revisiting key concepts and reflecting on how they were applied to actual project tasks.
+* Finalized outstanding activities and documentation required by the FCAJ program, ensuring that the assigned learning objectives and internship milestones were properly addressed.
+* Reviewed personal progress, identified areas that still require improvement, and outlined future learning priorities in cloud computing, AI development and AWS-based application deployment.
+* Reflected on the experience of working in a collaborative technical environment, particularly the importance of independent research, effective communication and continuous learning when developing real-world solutions.
 
 ### Program completion plan
 
