@@ -18,13 +18,15 @@ pre: " <b> 1.7. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành |
 | --- | --- | --- | --- |
-| 3 | **Đầu vào Risk Agent (4.5c):** thiết kế prompt nhận điều khoản, nhóm điều khoản và các rule ứng viên do bộ phát hiện sơ bộ đề xuất. Yêu cầu agent xét ý nghĩa và ngữ cảnh thay vì chỉ dựa vào từ khóa. **Kiểm chứng rule:** quy định kết quả xác nhận, bác bỏ hoặc cần xem xét thêm (confirmed, rejected, needs_review). Chỉ chấp nhận nhận định có trích dẫn nguyên văn phù hợp từ điều khoản; không tự tạo căn cứ hoặc biến trường hợp chưa rõ thành vi phạm đã xác nhận. **Kiểm tra kết quả:** chuẩn hóa danh sách verdict và các dấu hiệu bổ sung theo schema; kiểm tra mã rule, category phù hợp, ID điều khoản và bằng chứng. Tách riêng những mục chưa đủ căn cứ để chuyển sang bước review. **Bước tính điểm toàn hợp đồng:** xây dựng hướng xử lý tổng hợp verdict theo hợp đồng, tách chế độ kiểm chứng từng điều khoản và chế độ tính điểm; chuẩn bị cho bước hoàn thiện công thức tuần 8–9. | 27/10/2026 | 27/10/2026 |
+| 3 | **Thiết kế đầu vào cho Risk Agent (4.5c):** xây dựng cấu trúc prompt để Risk Agent phân tích từng điều khoản dựa trên nội dung, nhóm điều khoản và các quy tắc tiềm năng được đề xuất từ bước nhận diện ban đầu. Tập trung đánh giá ý nghĩa và ngữ cảnh của điều khoản thay vì chỉ dựa vào việc khớp từ khóa. **Đánh giá quy tắc:** thiết lập ba kết quả xử lý gồm confirmed (xác nhận), rejected (bác bỏ) và needs_review (cần xem xét thêm). Yêu cầu mỗi kết luận phải có dẫn chứng trích nguyên văn từ hợp đồng, đồng thời ngăn việc đưa ra nhận định thiếu căn cứ, tự tạo lý do hoặc xem các trường hợp chưa chắc chắn là vi phạm đã được xác nhận. **Kiểm tra kết quả:** xây dựng cấu trúc đầu ra và các quy tắc kiểm định nhằm xác minh mã quy tắc, tính phù hợp giữa các nhóm điều khoản, mã định danh điều khoản và bằng chứng đi kèm. Những trường hợp chưa có đủ căn cứ được tách riêng để tiếp tục rà soát. **Tổng hợp mức độ rủi ro hợp đồng:** phác thảo cách tổng hợp kết quả đánh giá từ từng điều khoản thành nhận định rủi ro ở cấp độ toàn hợp đồng, đồng thời phân biệt rõ bước xác minh từng điều khoản với bước chấm điểm tổng thể, làm cơ sở để tiếp tục hoàn thiện công thức tính điểm trong Tuần 8–9. | 10/27/2026 | 10/27/2026 |
 
 ### Kết quả đạt được tuần 7
 
-* Có prompt và cấu trúc đầu ra kiểm chứng rule theo từng điều khoản, phân biệt rõ rủi ro đã xác nhận với tín hiệu cần xem xét.
-* Xác định nguyên tắc kiểm tra bằng chứng và xử lý kết quả không hợp lệ.
-* Có thiết kế hai bước verify_clause và score_contract để tiếp tục hoàn thiện trong notebook.
+* Xây dựng bộ hướng dẫn và cấu trúc phản hồi cho Risk Agent nhằm phân biệt các rủi ro đã được xác nhận, quy tắc bị bác bỏ và những trường hợp cần xem xét thêm.
+* Bổ sung nguyên tắc đánh giá dựa trên bằng chứng, bảo đảm mỗi kết luận đều có căn cứ từ nội dung hợp đồng gốc và không đưa ra cảnh báo thiếu cơ sở.
+* Thiết kế các bước kiểm tra đầu ra để phát hiện dữ liệu bị thiếu, mã quy tắc không nhất quán, mã điều khoản sai lệch và dẫn chứng không phù hợp.
+* Hoàn thiện cách tổ chức hai luồng xử lý verify_clause và score_contract trong notebook, tách biệt việc xác minh từng điều khoản với quá trình tổng hợp rủi ro toàn hợp đồng.
+* Rà soát kết quả đầu ra và điều chỉnh logic xử lý, tạo cơ sở cho các bước kiểm thử, sửa lỗi và tích hợp Risk Agent tiếp theo.
 
 ### Liên hệ với kiến trúc tổng thể
 

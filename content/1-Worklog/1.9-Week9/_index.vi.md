@@ -20,13 +20,13 @@ pre: " <b> 1.9. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành |
 | --- | --- | --- | --- |
-| 3 | **Hoàn thiện mode verify_clause:** rà soát rule ứng viên, điều kiện xác nhận/bác bỏ và cách biểu diễn dấu hiệu bổ sung; đảm bảo verdict gắn với đúng điều khoản, đúng rule và bằng chứng nguyên văn. **Hoàn thiện mode score_contract:** thiết kế hướng dẫn tổng hợp các verdict đã kiểm chứng theo hợp đồng, áp dụng policy để tính điểm theo nhóm và tổng điểm, phân biệt điểm đã xác nhận với phần chưa chắc chắn. Trong notebook, Python đóng vai trò tính tham chiếu và hậu kiểm để phát hiện sai số, không dùng điểm regex tạm như kết luận đã xác minh. **Chuẩn hóa công thức và ví dụ:** đối chiếu cách tính với các trường hợp rule lặp, rule thiếu mục, điều khoản cần review và giới hạn điểm; rà soát các ví dụ nhằm tránh dạy agent kết luận vượt quá bằng chứng. **Chốt bộ prompt:** hoàn thiện hai file prompt Extraction và hai file prompt Risk, thống nhất vai trò, ràng buộc, schema và yêu cầu công thức; chuẩn bị bàn giao sang bước kiểm thử offline. | 10/11/2026 | 10/11/2026 |
+| 3 | **Hoàn thiện quy trình xác minh điều khoản (verify_clause):** rà soát lại cơ chế đối chiếu quy tắc và điều chỉnh các điều kiện để xác nhận, bác bỏ hoặc đánh dấu những trường hợp có dấu hiệu vi phạm cần được xem xét thêm. Kiểm tra mối liên hệ giữa kết quả đánh giá, điều khoản tương ứng và mã quy tắc, đồng thời bảo đảm phần dẫn chứng được trích chính xác từ hợp đồng gốc. **Phát triển quy trình chấm điểm hợp đồng (score_contract):** hoàn thiện hướng dẫn tổng hợp kết quả xác minh ở cấp độ điều khoản thành điểm rủi ro theo từng nhóm và cho toàn bộ hợp đồng. Làm rõ cách tính điểm đối với các rủi ro đã được xác nhận và cách tách biệt những kết quả còn chưa chắc chắn. Rà soát các bước tính toán bằng Python và kiểm tra dữ liệu sau xử lý trong notebook nhằm phát hiện giá trị không hợp lệ hoặc kết quả thiếu nhất quán; đồng thời xác định rõ các kết quả khớp regex ban đầu chỉ mang tính chất nhận diện, chưa phải kết luận rủi ro đã được xác minh. **Rà soát công thức và dữ liệu ví dụ:** kiểm tra cách xử lý quy tắc trùng lặp, các điều khoản hoặc nội dung còn thiếu, những trường hợp cần xem xét thêm và giới hạn điểm số. Điều chỉnh các tình huống minh họa để tránh việc Agent đưa ra kết luận vượt quá những bằng chứng hiện có. **Hoàn thiện bộ Prompt:** hoàn tất bốn tài liệu hướng dẫn, gồm hai tệp dành cho Extraction Agent và hai tệp dành cho Risk Agent. Đối chiếu lại vai trò, giới hạn xử lý, cấu trúc đầu ra và yêu cầu tính điểm giữa các tài liệu, chuẩn bị cho giai đoạn kiểm thử offline tiếp theo. | 11/10/2026 | 11/10/2026 |
 
 ### Kết quả đạt được tuần 9
 
-* Hoàn thiện bộ bốn file prompt và phương pháp đánh giá thử nghiệm cho hai vai trò.
-* Có cơ chế kiểm tra độc lập điểm Risk bằng Python và quy tắc xử lý kết quả chưa chắc chắn.
-* Chốt giai đoạn hoàn thiện prompt/công thức chung của tuần 8–9 vào 10/11/2026.
+* Hoàn thiện bốn tài liệu prompt dành cho Extraction Agent và Risk Agent, đồng thời xây dựng phương pháp đánh giá rủi ro thử nghiệm ở cả cấp độ điều khoản và toàn bộ hợp đồng.
+* Xây dựng quy trình kiểm tra điểm số độc lập bằng Python nhằm đối chiếu kết quả tính toán, xử lý các trường hợp chưa đủ căn cứ và hạn chế việc đưa những phát hiện chưa được xác minh vào điểm rủi ro chính thức.
+* Tổng hợp các nội dung đã hoàn thiện về prompt và logic chấm điểm, đánh dấu hoàn thành cột mốc phát triển chung của Tuần 8–9 vào ngày 10/11/2026.
 
 ### Liên hệ với kiến trúc tổng thể
 

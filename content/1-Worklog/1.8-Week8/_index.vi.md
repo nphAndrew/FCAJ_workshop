@@ -22,13 +22,13 @@ pre: " <b> 1.8. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành |
 | --- | --- | --- | --- |
-| 3 | **Tổ chức bộ prompt (4.5d):** chia tài liệu của mỗi agent thành hai phần Quy trình và Ràng buộc, Cấu trúc và Công thức. Nội dung mô tả vai trò, các bước xử lý, dữ liệu nhận vào, cách trình bày kết quả và các hành vi không được thực hiện; giữ ranh giới giữa trích xuất facts và đánh giá rủi ro. **Đồng bộ cấu trúc:** rà soát cách mô tả JSON và constraints để tránh việc prompt yêu cầu một định dạng nhưng schema hoặc validator lại kiểm tra khác. Bổ sung yêu cầu bằng chứng nguyên văn, không trùng, không tự suy diễn và xử lý thông tin chưa chắc chắn. **Ví dụ minh họa (4.5e):** thiết kế cơ chế lấy trích đoạn từ chính hợp đồng đã chọn trong lần chạy, giữ mã hợp đồng, mã điều khoản và thông tin nguồn. Ví dụ chỉ minh họa cấu trúc, không tự gán verdict hoặc điểm chưa được kiểm chứng. **Rà soát nội dung:** đối chiếu câu chữ trong prompt Extraction/Risk với các trường hợp dữ liệu thực tế, sửa các hướng dẫn không nhất quán hoặc có thể gây hiểu sai. | 03/11/2026 | 10/11/2026 |
+| 3 | **Hoàn thiện tài liệu hướng dẫn cho các Agent (4.5d):** tiến hành sắp xếp và hệ thống hóa tài liệu làm việc của Extraction Agent và Risk Agent thành các phần riêng biệt, bao gồm quy trình thực hiện, giới hạn xử lý, định dạng đầu ra và logic đánh giá. Rà soát nhiệm vụ cũng như trình tự hoạt động của từng Agent để bảo đảm việc trích xuất thông tin hợp đồng được phân tách rõ ràng với quá trình nhận diện và đánh giá rủi ro. **Điều chỉnh Prompt:** cập nhật nội dung hướng dẫn nhằm làm rõ dữ liệu đầu vào, kết quả mong đợi và cách xử lý trong từng tình huống. Đối chiếu các chỉ dẫn với cấu trúc JSON và logic kiểm tra dữ liệu để phát hiện những điểm chưa thống nhất. Bổ sung yêu cầu giữ nguyên nội dung trích dẫn từ hợp đồng, hạn chế thông tin trùng lặp, không tự suy diễn khi thiếu căn cứ và xử lý phù hợp đối với các trường hợp chưa rõ ràng. **Chuẩn bị dữ liệu ví dụ (4.5e):** tìm hiểu và xây dựng cách tạo các ví dụ tham khảo từ những hợp đồng được lựa chọn trong mỗi lần chạy notebook. Bảo đảm dữ liệu ví dụ đi kèm mã hợp đồng, mã điều khoản và thông tin nguồn để thuận tiện cho việc truy xuất và đối chiếu. **Kiểm tra và rà soát nội dung:** so sánh kết quả mẫu với hướng dẫn của hai Agent, nhận diện những tình huống có thể gây nhầm lẫn và điều chỉnh lại các chỉ dẫn chưa rõ nghĩa. Đồng thời, sắp xếp các tài liệu sau khi cập nhật và ghi lại những nội dung cần tiếp tục kiểm chứng trong các buổi phát triển tiếp theo. | 11/03/2026 | 11/10/2026 |
 
 ### Kết quả đạt được tuần 8
 
-* Hình thành cấu trúc bốn file prompt (hai file cho mỗi vai trò) và cơ chế tạo ví dụ từ mẫu hiện tại.
-* Các ràng buộc prompt được đối chiếu với schema và validator, chuẩn bị cho việc chốt công thức ở tuần 9.
-* Đây là giai đoạn bắt đầu hoàn thiện bộ prompt, có mốc hoàn thành chung với tuần 9 ngày 10/11/2026.
+* Hoàn thiện cấu trúc tài liệu hướng dẫn với bốn tệp prompt riêng biệt, trong đó mỗi Agent có hai tệp phụ trách các nội dung khác nhau. Đồng thời, xây dựng quy trình tạo dữ liệu ví dụ từ những hợp đồng được lựa chọn trong mỗi lần chạy notebook.
+* Rà soát và đồng bộ nội dung prompt, yêu cầu đầu ra, cấu trúc JSON và các quy tắc kiểm định nhằm hạn chế sai lệch giữa các thành phần, chuẩn bị cho việc hoàn thiện công thức chấm điểm rủi ro trong Tuần 9.
+* Tổng hợp các nội dung đã điều chỉnh và ghi lại những vấn đề cần tiếp tục xử lý, đánh dấu giai đoạn hoàn thiện này theo cột mốc kết thúc Tuần 9 vào ngày 10/11/2026.
 
 ### Liên hệ với kiến trúc tổng thể
 

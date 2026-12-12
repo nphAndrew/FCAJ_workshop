@@ -20,13 +20,13 @@ pre: " <b> 1.9. </b> "
 
 | Day | Task | Start date | Completion date |
 | --- | --- | --- | --- |
-| 3 | **Finalize verify_clause:** reviewed candidate rules, confirmation/rejection conditions and additional indicators; ensured verdicts are associated with the correct clause, rule and verbatim evidence. **Finalize score_contract:** designed instructions for aggregating verified verdicts, applying policy to group and overall scores, and distinguishing confirmed points from uncertainty. In the notebook, Python performs reference calculation and post-validation to detect errors; preliminary regex scores are not verified conclusions. **Normalize formulas and examples:** reviewed repeated rules, missing-section rules, clauses needing review and score bounds; revised examples so agents are not taught to conclude beyond evidence. **Finalize prompts:** completed two Extraction and two Risk files, aligning roles, constraints, schemas and formula requirements before offline testing. | 11/10/2026 | 11/10/2026 |
+| 3 | **Clause verification refinement (verify_clause):** revisited the rule-matching process and refined the conditions for accepting, rejecting or flagging potential violations for further review. Checked the relationship between each assessment result, its corresponding clause and rule reference, ensuring that supporting evidence is quoted accurately from the source contract. **Contract scoring development (score_contract):** refined the instructions for combining verified clause-level results into category-level and overall contract scores. Clarified how confirmed risk points should be calculated separately from uncertain findings. Reviewed the Python calculation and post-processing steps in the notebook to identify invalid values or inconsistent results, while keeping preliminary regex matches as detection signals rather than confirmed risk conclusions. **Formula and example review:** examined duplicate rule handling, missing-section detection, review-required clauses and scoring boundaries. Updated sample cases to prevent the agents from making conclusions that exceed the available evidence. **Prompt completion:** finalized the four prompt documents, consisting of two files for Extraction Agent and two for Risk Agent. Cross-checked their responsibilities, restrictions, output schemas and scoring requirements to prepare for the upcoming offline testing stage. | 11/10/2026 | 11/10/2026 |
 
 ### Week 9 Achievements
 
-* Finalized four prompt files and an experimental risk-assessment approach for both roles.
-* Established independent Python score validation and uncertainty handling.
-* Completed the shared Week 8–9 prompt/formula milestone on 11/10/2026.
+* Completed the four prompt documents for Extraction Agent and Risk Agent, together with an initial risk-evaluation framework covering clause-level findings and overall contract assessment.
+* Developed a separate Python-based scoring verification process to cross-check calculated results, handle uncertain cases and prevent unverified findings from affecting confirmed risk scores.
+* Consolidated the prompt and scoring logic updates, marking the completion of the shared Week 8–9 development milestone on 11/10/2026.
 
 ### Relationship to the overall architecture
 
