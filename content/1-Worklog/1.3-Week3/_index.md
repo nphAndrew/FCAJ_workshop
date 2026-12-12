@@ -18,12 +18,12 @@ pre: " <b> 1.3. </b> "
 
 | Day | Task | Start date | Completion date |
 | --- | --- | --- | --- |
-| 5 | **Topic selection:** finalized ContractGuard with the team, an AI-assisted contract risk analysis application intended to identify clauses and issues requiring review. **Problem analysis:** identified contract ingestion, clause segmentation, classification, information extraction, risk assessment and result consolidation as the main processing steps. **Assigned responsibilities:** received the tasks of researching contract data processing in Google Colab, developing an experimental notebook, designing prompts and a verification framework for AI Agents, and supporting team reporting. | 10/01/2026 | 10/01/2026 |
+| 5 | **Project Discussion and Planning:** Joined the team discussion to review potential project directions and agreed to develop ContractGuard, an AI-powered solution designed to assist with reviewing contracts and highlighting content that may involve legal or business risks. **Understanding the Workflow:** Spent time breaking down the expected operation of the application, from receiving contract documents and organizing their contents to identifying important clauses, extracting relevant information, evaluating potential risks, and presenting the final analysis. **Initial Research and Preparation:** Began exploring approaches to processing contract documents using Google Colab and outlined the structure for an experimental notebook. Also started considering how prompts could guide AI Agents through specific tasks, together with methods for checking the accuracy and consistency of their outputs. **Team Coordination:** Discussed individual responsibilities and upcoming work with team members, collected relevant technical references, and organized initial notes to support the next development stages and project documentation. | 10/01/2026 | 10/01/2026 |
 
 ### Week 3 Achievements
 
-* Understood the ContractGuard objectives and assigned responsibilities.
-* Identified the notebook direction and deliverables: processed data, prompts, output structures and test results.
+* Gained an overall understanding of the project's intended functionality, development priorities and the scope of my contribution within the team.
+* Established an initial working plan for the experimental phase, including preparing contract-related datasets, exploring suitable processing methods, designing instructions for AI Agents, defining expected response formats and recording evaluation results for further improvement.
 
 ### Relationship to the overall architecture
 

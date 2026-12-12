@@ -18,12 +18,12 @@ pre: " <b> 1.3. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành |
 | --- | --- | --- | --- |
-| 5 | **Lựa chọn đề tài:** cùng nhóm chốt ContractGuard – ứng dụng hỗ trợ phân tích rủi ro hợp đồng bằng AI, nhằm giúp người dùng nhận diện điều khoản và các vấn đề cần xem xét. **Tìm hiểu bài toán:** xác định các bước nhận văn bản hợp đồng, tách điều khoản, phân loại, trích xuất thông tin, đánh giá rủi ro và tổng hợp kết quả. **Tiếp nhận nhiệm vụ được giao:** nghiên cứu xử lý dữ liệu hợp đồng trên Google Colab, xây dựng notebook thử nghiệm, thiết kế prompt và khung kiểm chứng cho AI Agent; đồng thời hỗ trợ tổng hợp và hoàn thiện báo cáo nhóm. | 01/10/2026 | 01/10/2026 |
+| 5 | **Thảo luận và định hướng dự án:** Tham gia trao đổi cùng các thành viên để xem xét những ý tưởng có thể triển khai và thống nhất lựa chọn ContractGuard làm đề tài chung. Đây là ứng dụng hỗ trợ phân tích hợp đồng bằng AI, hướng đến việc phát hiện các điều khoản và nội dung có khả năng tiềm ẩn rủi ro cần được xem xét kỹ hơn. **Tìm hiểu quy trình xử lý:** Dành thời gian phân tích các công đoạn chính của hệ thống, bao gồm tiếp nhận tài liệu hợp đồng, phân tách nội dung thành từng điều khoản, phân loại thông tin, trích xuất dữ liệu quan trọng, đánh giá mức độ rủi ro và tổng hợp kết quả phân tích. **Nghiên cứu và chuẩn bị kỹ thuật:** Bắt đầu tìm hiểu các phương pháp xử lý dữ liệu hợp đồng trên Google Colab, đồng thời phác thảo cấu trúc notebook để phục vụ quá trình thử nghiệm. Tìm hiểu cách xây dựng prompt nhằm định hướng hoạt động của các AI Agent và bước đầu đề xuất phương pháp kiểm tra độ chính xác, tính nhất quán của kết quả đầu ra. **Trao đổi và phối hợp nhóm:** Thống nhất nhiệm vụ cá nhân với các thành viên, tìm kiếm tài liệu kỹ thuật liên quan và ghi chép những nội dung quan trọng để chuẩn bị cho các giai đoạn nghiên cứu, phát triển và hoàn thiện dự án tiếp theo. | 10/01/2026 | 10/01/2026 |
 
 ### Kết quả đạt được tuần 3
 
-* Nắm được mục tiêu dự án ContractGuard và phạm vi nhiệm vụ được phân công.
-* Xác định hướng triển khai notebook cá nhân và các sản phẩm cần làm: dữ liệu đã xử lý, prompt, cấu trúc đầu ra và kết quả kiểm thử.
+* Nắm được định hướng phát triển tổng thể của ContractGuard, mục tiêu mà hệ thống hướng đến và phạm vi công việc cá nhân trong quá trình triển khai dự án.
+* Xây dựng kế hoạch sơ bộ cho giai đoạn nghiên cứu và thử nghiệm, tập trung vào chuẩn bị dữ liệu hợp đồng, tìm hiểu phương pháp xử lý phù hợp, thiết kế hướng dẫn cho AI Agents, xác định định dạng kết quả đầu ra và ghi nhận kết quả kiểm thử để phục vụ việc điều chỉnh sau này.
 
 ### Liên hệ với kiến trúc tổng thể
 
