@@ -22,12 +22,12 @@ pre: " <b> 1.1. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| At home | **AWS account registration:** studied Free and Paid Plans, followed FCAJ account setup and verification instructions, and learned about the initial 100 USD credit for eligible accounts. **AWS Management Console:** explored Regions, Availability Zones and common services; reviewed the five additional credit-earning activities in Explore AWS. **Budget setup:** completed the AWS Budgets cost-budget activity according to the guide; learned how to monitor charges, credits and experimental resources. | 09/14/2026 | 09/21/2026 | [AWS FCAJ – Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| At home | **AWS Account and Initial Setup:** Reviewed the available AWS account options and completed the registration and verification process based on the FCAJ onboarding materials. Gained an understanding of the 100 USD promotional credit offered to eligible new users. **AWS Console Familiarization:** Navigated the AWS Management Console to understand its main interface, regional infrastructure (Regions and Availability Zones), and key cloud services. Also explored the Explore AWS section to identify five activities that could provide additional credits. **Cost Management:** Configured an AWS Budget with a cost-based threshold by following the provided instructions. Practiced tracking service usage, monitoring account expenses, checking available credits, and controlling costs when testing AWS resources. | 09/14/2026 | 09/21/2026 | [AWS FCAJ – Cloud Journey](https://cloudjourney.awsfcaj.com) |
 
 ### Week 1 Achievements
 
-* Understood how to use the AWS Console and the credit-earning process.
-* Prepared the account and budget before continuing hands-on AWS activities in Week 2. The two-week target under the FCAJ guide is an initial 100 USD plus up to 100 USD from five activities, not a cash payment.
+* Became familiar with navigating AWS services, managing account resources, and understanding the requirements for obtaining promotional credits.
+* Completed the initial account configuration and established a cost-monitoring plan to ensure readiness for practical cloud exercises in the following week. According to the FCAJ program, participants may receive an initial credit of 100 USD and earn up to an additional 100 USD by completing five designated activities. These credits are intended for AWS service usage rather than direct cash withdrawal.
 
 ### References
 
