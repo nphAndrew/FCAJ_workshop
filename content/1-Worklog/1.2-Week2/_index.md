@@ -20,12 +20,12 @@ pre: " <b> 1.2. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| 2 | **Amazon EC2:** practiced launching an EC2 instance through Explore AWS and learned the purpose, basic configuration and operating state of a virtual server. **Amazon Bedrock:** tried a foundation model in the Bedrock Playground to understand AI model inputs and outputs. **AWS Lambda:** followed the guided web application activity and explored serverless execution. **Amazon RDS/Aurora:** practiced creating a database through the guided activity and explored managed databases. **AWS Budgets and Billing:** checked and completed the cost-budget activity prepared in Week 1; reviewed all five additional credit activities and learned how to track credits and charges and clean up unused lab resources. | 09/21/2026 | 09/21/2026 | [AWS FCAJ – Cloud Journey](https://cloudjourney.awsfcaj.com) |
+| 2 | **Cloud Computing Practice:** Started working with Amazon EC2 by setting up a virtual machine and observing how its configuration affects the operation of a cloud server. Explored the instance management interface and became familiar with the basic process of starting and stopping computing resources. **Generative AI Exploration:** Accessed Amazon Bedrock and experimented with a foundation model using different inputs to observe its generated responses. This provided an initial understanding of how AI models can be accessed through AWS. **Serverless Computing:** Worked through a practical exercise with AWS Lambda, exploring how functions can be executed without having to maintain a dedicated server. **Database Services:** Continued with an Amazon RDS/Aurora exercise, going through the database creation process and examining how AWS handles database infrastructure. **Account and Expense Review:** Returned to the AWS Billing and Budgets dashboard to review account spending and credit usage. Checked the progress of the available credit-reward tasks and reviewed the importance of removing temporary resources after completing experiments to avoid unnecessary charges. | 09/21/2026 | 09/21/2026 | [AWS FCAJ – Cloud Journey](https://cloudjourney.awsfcaj.com) |
 
 ### Week 2 Achievements
 
-* Completed the guided activities for an additional 100 USD in credits (five activities at 20 USD each), supplementing the initial 100 USD credit for eligible accounts.
-* Understood compute, AI, serverless, database and cost-management services as a foundation for subsequent project work.
+* Successfully worked through the five AWS credit-reward tasks, each contributing 20 USD in promotional credits, bringing the potential total benefit to 200 USD when combined with the initial credit for eligible accounts.
+* Developed a broader understanding of how AWS resources support different technical needs, including virtual server deployment, AI experimentation, serverless applications, database operations, and expenditure tracking. These practical experiences provided useful preparation for more advanced cloud-based development tasks.
 
 ### References
 
