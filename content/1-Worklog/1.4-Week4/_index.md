@@ -27,5 +27,5 @@ pre: " <b> 1.4. </b> "
 * Identified several challenges involving document readability, content preservation and automatic clause classification. Recognized that the current categorization approach still requires manual verification and further refinement before being used for formal evaluation.
 ### Relationship to the overall architecture
 
-**Document processing – flow 5:** this notebook functionality corresponds to reading and chunking documents before sending content to AI agents. The experimental Colab version processes sample files; it does not receive SQS jobs or implement the team OCR service. Preliminary classification also supports **Classification** input preparation.
+**Document preparation – flow 5:** developed an independent document-processing workflow to extract text from PDF and DOCX files, organize the content into smaller sections and prepare the resulting data for downstream AI processing. The current implementation runs on sample documents in Google Colab and is intended for experimentation. It is not connected to the SQS message queue and does not replace or implement the team's OCR service. The initial clause categorization also provides structured information that can be used as input for the Classification stage.
 

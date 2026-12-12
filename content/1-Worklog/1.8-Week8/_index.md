@@ -32,4 +32,4 @@ pre: " <b> 1.8. </b> "
 
 ### Relationship to the overall architecture
 
-Supports **Classification** and **Risk Scoring** through instructions for inputs, procedures, outputs and verification. Handoff-data design may support agent coordination, but the notebook does not implement **LangGraph orchestration**.
+**Agent workflow preparation – Classification and Risk Scoring:** developed structured instructions to define how contract information is received, processed and returned by the AI components. Specified the expected input fields, processing steps, output formats and verification conditions to support consistent clause classification and risk assessment. Also organized the intermediate data and references needed to transfer results between agent-related tasks, helping establish a clearer interaction flow within the three-agent architecture. This work provides preparation for future agent coordination, but the actual LangGraph workflow and orchestration mechanism have not been implemented in the notebook.

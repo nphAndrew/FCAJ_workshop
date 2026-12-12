@@ -28,4 +28,4 @@ pre: " <b> 1.4. </b> "
 
 ### Liên hệ với kiến trúc tổng thể
 
-**Document processing – luồng số 5:** phần notebook này tương ứng về chức năng với đọc tài liệu và chunking trước khi chuyển nội dung sang AI agents. Phiên bản thử nghiệm chạy trên Colab xử lý file mẫu; không nhận job qua SQS, không tự triển khai OCR của nhóm. Phân loại sơ bộ còn hỗ trợ việc chuẩn bị đầu vào cho **Classification**.
+**Chuẩn bị và xử lý tài liệu – luồng 5:** xây dựng quy trình thử nghiệm độc lập nhằm đọc nội dung từ các tệp PDF và DOCX, chia văn bản thành những phần nhỏ hơn và chuẩn bị dữ liệu cho các bước xử lý tiếp theo của AI Agent. Phiên bản hiện tại được chạy trên các tài liệu mẫu bằng Google Colab, phục vụ mục đích nghiên cứu và thử nghiệm. Quy trình này chưa kết nối với hàng đợi SQS và không thay thế hay triển khai dịch vụ OCR của nhóm. Bên cạnh đó, bước phân loại điều khoản ban đầu giúp chuẩn bị dữ liệu có cấu trúc để cung cấp đầu vào cho chức năng Classification.

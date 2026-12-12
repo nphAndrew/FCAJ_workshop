@@ -24,4 +24,7 @@ pre: " <b> 1.12. </b> "
 
 ### Week 12 Achievements
 
-* Plan for program wrap-up and completion.
+* Reviewed the overall internship progress and organized the remaining tasks to prepare for the program's final stage.
+* Consolidated project documentation, technical notes and completed deliverables for the final handover.
+* Prepared a wrap-up plan covering outstanding work, report completion and final project presentation.
+* Reflected on the technical knowledge and practical experience gained throughout the internship, identifying areas for further improvement and learning.

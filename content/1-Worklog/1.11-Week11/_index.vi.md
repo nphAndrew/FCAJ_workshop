@@ -29,7 +29,7 @@ pre: " <b> 1.11. </b> "
 
 ### Liên hệ với kiến trúc tổng thể
 
-Đóng góp thuộc phần **Technical Documentation/Workshop** của toàn dự án. Hình ảnh minh họa các thao tác demo giúp diễn giải kiến trúc và hướng dẫn của nhóm, không đồng nghĩa với việc cá nhân trực tiếp triển khai hoặc nghiệm thu từng thành phần AWS.
+**Đóng góp tài liệu kỹ thuật và nội dung Workshop:** tham gia hỗ trợ hoàn thiện tài liệu kỹ thuật của dự án thông qua việc rà soát sơ đồ kiến trúc, mô tả chức năng và các nội dung phục vụ Workshop. Sắp xếp các phần giải thích kỹ thuật cùng hình ảnh minh họa nhằm trình bày rõ hơn thiết kế tổng thể, các giai đoạn xử lý chính và mối liên hệ giữa những thành phần trong hệ thống. Đồng thời, đối chiếu nội dung tài liệu với thông tin triển khai hiện có để bảo đảm cách mô tả các quy trình được nhất quán, giúp các thành viên dễ theo dõi và sử dụng trong quá trình trao đổi kỹ thuật. Các ảnh chụp màn hình được sử dụng làm tư liệu minh họa cho kiến trúc và hướng dẫn của nhóm, không đồng nghĩa với việc cá nhân tôi đã trực tiếp triển khai, cấu hình hoặc hoàn tất kiểm thử nghiệm thu đối với tất cả dịch vụ AWS và thành phần hạ tầng.
 
 
 

@@ -30,4 +30,4 @@ pre: " <b> 1.7. </b> "
 
 ### Relationship to the overall architecture
 
-**Risk Scoring (flow 6):** this directly relates to identifying and verifying risks in the three-agent block. Verification research uses contract text and existing rules; it does not establish MCP integration, legal retrieval, Qdrant connectivity or LLM execution.
+**Risk evaluation process – flow 6:** focused on developing and examining the logic used to detect, assess and verify potential contractual risks within the three-agent architecture. The experimental workflow compares individual contract clauses against predefined rules and evaluates whether the available text provides sufficient evidence to support a risk finding. It also distinguishes verified results from cases that remain uncertain and require additional review. This work provides a preliminary foundation for the Risk Scoring function in the overall AI workflow. However, the current implementation is limited to rule-based experiments and offline validation using contract samples. It does not include MCP communication, integration with legal knowledge retrieval services, Qdrant database access or actual LLM execution.

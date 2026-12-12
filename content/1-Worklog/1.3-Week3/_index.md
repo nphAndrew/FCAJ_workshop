@@ -27,4 +27,4 @@ pre: " <b> 1.3. </b> "
 
 ### Relationship to the overall architecture
 
-In the overall architecture, the assignment primarily supports **Document processing (PDF/DOCX reading, chunking)** and the **Classification** and **Risk Scoring** functions in the **3 AI agents** block of the AI subsystem. The personal notebook is developed independently in Google Colab; it is not a deployed EC2 service.
+Within the ContractGuard system, my work contributes mainly to the AI processing layer, particularly the document-handling workflow and the classification and risk-evaluation capabilities performed by the three AI agents. My implementation and experiments are carried out separately in a personal Google Colab notebook. This notebook serves as an independent development environment and is not part of the deployed AWS infrastructure or an application running on an EC2 instance.

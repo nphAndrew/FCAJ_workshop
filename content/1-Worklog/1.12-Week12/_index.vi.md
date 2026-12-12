@@ -24,4 +24,7 @@ pre: " <b> 1.12. </b> "
 
 ### Kết quả đạt được tuần 12
 
-* Kế hoạch tổng kết và hoàn tất chương trình.
+* Rà soát tiến độ thực tập tổng thể và sắp xếp những công việc còn lại để chuẩn bị cho giai đoạn kết thúc chương trình.
+* Tổng hợp tài liệu dự án, ghi chú kỹ thuật và các sản phẩm đã hoàn thành để phục vụ quá trình bàn giao cuối kỳ.
+* Lập kế hoạch tổng kết, bao gồm xử lý các công việc còn tồn đọng, hoàn thiện báo cáo và chuẩn bị nội dung trình bày dự án.
+* Nhìn lại những kiến thức chuyên môn và kinh nghiệm thực tế đã tích lũy trong thời gian thực tập, đồng thời xác định các kỹ năng cần tiếp tục cải thiện.

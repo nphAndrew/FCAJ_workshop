@@ -27,4 +27,4 @@ pre: " <b> 1.3. </b> "
 
 ### Liên hệ với kiến trúc tổng thể
 
-Trong kiến trúc tổng thể, nhiệm vụ được giao chủ yếu phục vụ khối **Document processing (PDF/DOCX reading, chunking)** và hai chức năng **Classification** và **Risk Scoring** trong khối **3 AI agents**, thuộc phân hệ AI. Notebook cá nhân được phát triển độc lập trên Google Colab; không phải một service đã triển khai trên EC2 của nhóm.
+Trong hệ thống ContractGuard, phần công việc của tôi tập trung chủ yếu vào tầng xử lý AI, đặc biệt là quy trình tiếp nhận và xử lý tài liệu, phân loại điều khoản và đánh giá mức độ rủi ro thông qua ba AI Agent. Các hoạt động phát triển và thử nghiệm được thực hiện độc lập trên notebook Google Colab cá nhân. Notebook này đóng vai trò là môi trường nghiên cứu và phát triển riêng, không thuộc hạ tầng AWS đã triển khai và cũng không phải một dịch vụ đang vận hành trên EC2.

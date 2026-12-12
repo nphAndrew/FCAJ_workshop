@@ -32,4 +32,4 @@ pre: " <b> 1.8. </b> "
 
 ### Liên hệ với kiến trúc tổng thể
 
-Liên quan đến **Classification** và **Risk Scoring** trong khối 3 AI agents: prompt cung cấp hướng dẫn đầu vào, quy trình, đầu ra và kiểm chứng. Việc thiết kế dữ liệu bàn giao có thể hỗ trợ điều phối agent, nhưng notebook không triển khai **Orchestration LangGraph**.
+**Chuẩn bị quy trình hoạt động cho AI Agent – Classification và Risk Scoring:** xây dựng hệ thống hướng dẫn có cấu trúc nhằm xác định cách các thành phần AI tiếp nhận, xử lý và trả về thông tin hợp đồng. Làm rõ các trường dữ liệu đầu vào, trình tự xử lý, định dạng kết quả và điều kiện kiểm tra để hỗ trợ quá trình phân loại điều khoản và đánh giá rủi ro được nhất quán. Bên cạnh đó, tổ chức dữ liệu trung gian và các thông tin tham chiếu cần thiết cho việc chuyển giao kết quả giữa những tác vụ liên quan đến từng Agent, qua đó chuẩn bị cơ sở cho sự phối hợp trong kiến trúc ba AI Agent. Tuy nhiên, phần công việc này mới dừng ở thiết kế dữ liệu và quy trình hỗ trợ phối hợp; notebook chưa triển khai workflow hoặc cơ chế điều phối Agent bằng LangGraph.

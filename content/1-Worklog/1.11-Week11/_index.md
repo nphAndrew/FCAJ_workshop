@@ -29,4 +29,4 @@ pre: " <b> 1.11. </b> "
 
 ### Relationship to the overall architecture
 
-This is a **Technical Documentation/Workshop** contribution across the project. Demo screenshots help explain the team architecture and instructions; they do not establish personal deployment or acceptance of each AWS component.
+**Technical documentation and workshop support:** contributed to the project's technical documentation by reviewing architecture diagrams, implementation descriptions and workshop materials. Helped organize technical explanations and supporting screenshots to illustrate the overall system design, major processing stages and interactions between different components. Reviewed the consistency between the documented workflows and the available project information, making the materials easier for team members to understand and use during technical discussions. The screenshots serve as visual references for explaining the team's architecture and development instructions; they should not be interpreted as evidence that I personally deployed, configured or completed acceptance testing for every AWS service or infrastructure component.
